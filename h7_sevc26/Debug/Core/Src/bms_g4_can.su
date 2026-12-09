@@ -1,0 +1,2 @@
+../Core/Src/bms_g4_can.c:8:6:G4_ProcessFrame	16	static
+../Core/Src/bms_g4_can.c:32:20:G4_GetData	4	static
